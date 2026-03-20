@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise Futbol</title>
+  </head>
+  <body>
+    
+  <!-- Importarmos la Clase Mayor -->
+    <script type="module">
+        import cTorneo from "./dist/controllers/Cl_cTorneo.js";
+            new cTorneo();
+    </script>
+
+    <div id="body">
+
+    <!-- Creamos una Sección -->
+        <section id="team" hidden>
+
+        <!-- Tituto de Donde Solicitan los Datos -->
+            <div>
+                <h3 id="team_lblEquipo">Resultado Por Equipo</h3>
+            </div>
+        
+        <!-- Input del Nombre del Equipo -->
+            <div>
+                <label> Nombre Del Equipo:
+                    <input type="text" id="team_inNombre" placeholder="The Grasshopper">
+                </label>
+            </div>
+
+        <!-- Input de Juegos Ganados -->
+            <div>
+                <label> Numero de Juegos Ganados:
+                    <input type="number" id="team_inVictorias" placeholder="Ej: 16">
+                </label>
+            </div>
+
+        <!-- Input de Juegos Perdidos -->
+            <div>
+                <label> Numero de Juegos Perdidos:
+                    <input type="number" id="team_inDerrotas" placeholder="Ej: 5">
+                </label>
+            </div>
+
+        <!-- Botones de Aceptar y Cancelar -->
+            <div>
+              <button id="team_btCancelar"><strong>Cancelar</strong></button>
+              <button id="team_btAceptar"><strong>Aceptar</strong></button>
+            </div>
+
+        </section>
+
+        <!-- Separación de los Datos que van a Solicitar Proximamente... -->
+          <hr>
+
+        <!-- Boton de Procesar Un Equipo -->
+            <div style="margin-bottom: 20px;">
+                <button id="body_btProcesar1Team"><strong>Procesar Un Equipo</strong></button>
+            </div>
+        
+        <!-- Reporte Solicitado -->
+            <div>
+                <strong>Equipo con la Mayor Cantidad de Victorias:</strong> <span id="body_lblMayorNombre">0</span>
+            </div>
+
+            <div>
+                <strong>Equipo que Perdio Menos Juegos:</strong> <span id="body_lblMenorNombre">0</span>
+            </div>
+
+            <div>
+                <strong>Porcentaje del Equipo Con Más Victorias:</strong> <span id="body_lblPorcentaje">0</span>
+            </div>
+
+            <div>
+                <strong>En el Torneo se Jugaron "<span id="body_lblJuegos">0</span>" Juegos:</strong> 
+                  "<span id="body_lblVictorias">0</span>" Victorias y "<span id="body_lblDerrotas">0</span>" Derrotas.
+            </div>
+
+      <!--   Exercise Futbol MVC (Modificado)
+
+    En el estado Lara se conoce una gran variedad de equipos de fútbol. De cada equipo
+  se conoce su Nombre, La cantidad de Juegos Ganados y La cantidad de Juegos Perdidos.
+
+    Se Requiere un programa que indique:
+
+  1. El nombre del equipo con la mayor cantidad de juegos ganados
+  2. El nombre del equipo que perdio menos juegos
+  3. El porcentaje del equipo con mas victorias
+  4. Total de Juegos del Torneo con sus victorias y derrotas.
+   -->
+  </body>
+</html>
